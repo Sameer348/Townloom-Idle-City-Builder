@@ -2,6 +2,8 @@
 
 **App name (30 max):** Townloom: Idle City Builder
 
+**Package name:** `com.townloom.idlecity.buildergame`
+
 **Short description (80 max):** Build roads, homes and factories, and grow a small town into a living city.
 
 **Full description:**
