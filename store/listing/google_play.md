@@ -52,6 +52,7 @@ FREE AND PRIVATE
 ## Files
 
 - App bundle: `release/townloom-1.0.0-play.aab` (kept out of git)
+- APK for installing directly on a phone: `release/townloom-1.0.0.apk` (kept out of git)
 - Icon 512: `store/play_icon_512.png`
 - Feature graphic: `store/feature_graphic_1024x500.png`
 - Screenshots: `store/screenshots/play_phone`, `play_tablet_7`, `play_tablet_10`
